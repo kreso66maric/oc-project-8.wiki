@@ -3,3 +3,24 @@
 ## MVC
 
 Application was build using web technologies **HTML5**, **CSS3**, **JavaScript** and it uses **todoMVC** famework and **Jasmine** framework for unit tests.
+It is designed around *Model*-*View*-*Controller* (**MVC**) framework.
+**MVC** is an architectural pattern that separates an application into three main logical components: *Model*, *View*, and *Controller*.
+
+## Main Components
+
+* **Model**: Includes all the data and it's related logic
+* **View**: Presents data to the user or handles user information
+* **Controller**: An interface between *Model* and *View* component
+
+## Other Components
+
+* `app.js` Main application module
+* `store.js` The database management of the app, it uses the browser local storage
+* `template.js` Used to build the interface to html
+* `helper.js` This is a library of methods use globaly by other modules
+
+## Dependencies used for this project
+
+* `todomvc-app-css`
+* `todomvc-common`
+* `jasmine-core`
