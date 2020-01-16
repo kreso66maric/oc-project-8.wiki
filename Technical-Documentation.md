@@ -18,6 +18,9 @@ It is designed around *Model*-*View*-*Controller* (**MVC**) framework.
 * `store.js` The database management of the app, it uses the browser local storage
 * `template.js` Used to build the interface to html
 * `helper.js` This is a library of methods use globaly by other modules
+* `model.js` Updates the local database via the `store.js`
+* `view.js` Renders the view to the user and captures events and changes in the UI
+* `controller.js` Communicates between the view and model
 
 ## Dependencies used for this project
 
