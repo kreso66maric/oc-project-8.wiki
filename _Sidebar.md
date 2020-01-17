@@ -1,5 +1,5 @@
 ![Table of content](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/Content.png)
-## Table of Content
+# Table of Content
 
 1. [Home](https://github.com/kreso66maric/oc-project-8/wiki)
 1. [Introduction](https://github.com/kreso66maric/oc-project-8/wiki/Introduction)
