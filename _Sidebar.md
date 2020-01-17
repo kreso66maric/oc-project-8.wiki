@@ -1,4 +1,8 @@
-![Table of content](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/Content.png)
+
+<p align="center">
+  <img width="100" height="100" src="https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/Content.png">
+</p>
+
 # Table of Content
 
 * [Home](https://github.com/kreso66maric/oc-project-8/wiki)
