@@ -14,4 +14,4 @@
 * [Bug Fixes](https://github.com/kreso66maric/oc-project-8/wiki/Bug-Fixes)
 * [Performance Audit](https://github.com/kreso66maric/oc-project-8/wiki/Performance-Audit)
     * [To do list (Our app)](https://github.com/kreso66maric/oc-project-8/wiki/To-do-list)
-    * [To do list me (Competitor app)]()
+    * [To do list me (Competitor app)](https://github.com/kreso66maric/oc-project-8/wiki/To-do-list-me)
