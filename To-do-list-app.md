@@ -11,9 +11,9 @@ and proposed improvements.
 
 ![Audit metrics for to do list app](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/performance-metrics-02.png)
 
-## Improvements to consider
+# Improvements to consider
 
-### Performance
+## Performance
 **Performance**: Passed audits (20)
 
 **Improvements**:
@@ -22,21 +22,21 @@ and proposed improvements.
 * Avoid chaining critical requests
 * Keep request counts low and transfer sizes small
 
-### Accessibility
+## Accessibility
 **Accessibility**: Passed audits (5)
 
 **Improvements**:
 * Form elements do not have associated labels
     * `<input class="new-todo" placeholder="What needs to be done?" autofocus="">`
 
-### Best practises
+## Best practises
 **Best practises**: Passed audits (13)
 
 **Improvements**:
 * Does not use HTTP/2 for all of its resources
 * Browser errors were logged to the console
 
-### SEO
+## SEO
 **SEO**: Passed audits (6)
 
 **Improvements**:
@@ -44,6 +44,6 @@ and proposed improvements.
 * Document does not have a meta description
 
 
-## Network performance
+# Network performance
 
 ![Audit network performance](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/performance-network-01.png)
