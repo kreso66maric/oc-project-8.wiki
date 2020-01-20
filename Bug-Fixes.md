@@ -27,6 +27,6 @@ Function that produced IDs for each item as they were created. Original code was
 
 **Fixed Code**
 
-In this fix UTC time is introduced adding . 
+In this fix UTC time is introduced adding `newId = new Date().getTime();`. 
 
-![Bug fix example fixed]()
+![Bug fix example fixed](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/bug-fix-04.png)
