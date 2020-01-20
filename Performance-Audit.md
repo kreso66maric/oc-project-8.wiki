@@ -1,5 +1,3 @@
-# Performance Audit
-
 <p align="center">
   <img width="270" height="200" src="https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/lighthouse-img.png">
 </p>
