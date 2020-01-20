@@ -5,13 +5,14 @@
 
 # Table of Content
 
-* [Home](https://github.com/kreso66maric/oc-project-8/wiki)
-* [Introduction](https://github.com/kreso66maric/oc-project-8/wiki/Introduction)
-* [App Installation](https://github.com/kreso66maric/oc-project-8/wiki/App-Installation)
-* [User Guide](https://github.com/kreso66maric/oc-project-8/wiki/User-Guide)
-* [App Features](https://github.com/kreso66maric/oc-project-8/wiki/App-Features)
-* [Technical Documentation](https://github.com/kreso66maric/oc-project-8/wiki/Technical-Documentation)
-* [Bug Fixes](https://github.com/kreso66maric/oc-project-8/wiki/Bug-Fixes)
-* [Performance Audit](https://github.com/kreso66maric/oc-project-8/wiki/Performance-Audit)
-    * [To do list (Our app)](https://github.com/kreso66maric/oc-project-8/wiki/To-do-list-app)
-    * [To do list me (Competitor app)](https://github.com/kreso66maric/oc-project-8/wiki/To-do-list-me)
+### [Home](https://github.com/kreso66maric/oc-project-8/wiki)
+### [Introduction](https://github.com/kreso66maric/oc-project-8/wiki/Introduction)
+### [App Installation](https://github.com/kreso66maric/oc-project-8/wiki/App-Installation)
+### [User Guide](https://github.com/kreso66maric/oc-project-8/wiki/User-Guide)
+### [App Features](https://github.com/kreso66maric/oc-project-8/wiki/App-Features)
+### [Technical Documentation](https://github.com/kreso66maric/oc-project-8/wiki/Technical-Documentation)
+### [Bug Fixes](https://github.com/kreso66maric/oc-project-8/wiki/Bug-Fixes)
+### [Performance Audit](https://github.com/kreso66maric/oc-project-8/wiki/Performance-Audit)
+
+* [To do list (Our app)](https://github.com/kreso66maric/oc-project-8/wiki/To-do-list-app)
+* [To do list me (Competitor app)](https://github.com/kreso66maric/oc-project-8/wiki/To-do-list-me)
