@@ -29,4 +29,4 @@ Function that produced IDs for each item as they were created. Original code was
 
 In this fix UTC time is introduced adding `new Date().getTime() + Math.floor(Math.random()*1000)`. 
 
-![Bug fix example fixed](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/bug-fix-04.png)
+![Bug fix example fixed]()
