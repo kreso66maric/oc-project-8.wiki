@@ -34,10 +34,12 @@ In this fix UTC time is introduced adding `newId = new Date().getTime();`.
 
 **Original Code**
 
-The `<label>` *for* attribute did not match the `<input>` *id* to target it.
+The `<input>` element was missing *id* to match the `<label>` *for* attribute.
 
 ![Bug fix toggle all fixed](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/bug-fix-05.png)
 
 **Fixed Code**
 
 ![Bug fix toggle all fixed](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/bug-fix-06.png)
+
+Added `id="toggle-all"` to the `<input>` element.
