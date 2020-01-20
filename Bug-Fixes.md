@@ -27,6 +27,6 @@ Function that produced IDs for each item as they were created. Original code was
 
 **Fixed Code**
 
-In this fix UTC time is introduced adding `new Date().getTime() + Math.floor(Math.random()*1000)`. 
+In this fix UTC time is introduced adding . 
 
 ![Bug fix example fixed]()
