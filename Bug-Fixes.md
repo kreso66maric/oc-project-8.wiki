@@ -1,5 +1,3 @@
-# Bug Fixes
-
 Two bugs were found in the project code. First bug was a spelling mistake in defining a function and it was easily spotted in developer console.
 Second bug was in a function that generated IDs for each item as they were created. ID creation was relaying on generating random number which could result in duplicate IDs.
 
