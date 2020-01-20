@@ -28,3 +28,16 @@ Function that produced IDs for each item as they were created. Original code was
 In this fix UTC time is introduced adding `newId = new Date().getTime();`. 
 
 ![Bug fix example fixed](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/bug-fix-04.png)
+
+
+## Bug 3
+
+**Original Code**
+
+The `<label>` *for* attribute did not match the `<input>` *id* to target it.
+
+![Bug fix toggle all fixed](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/bug-fix-05.png)
+
+**Fixed Code**
+
+![Bug fix toggle all fixed](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/bug-fix-06.png)
