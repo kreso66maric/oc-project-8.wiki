@@ -134,7 +134,7 @@ Below is a closer look for each of them and proposed improvements.
 
 ## Summary
 
-### To do list (Our app)
+## To do list (Our app)
 
 * **Pros**:
     * Simple design
@@ -149,7 +149,7 @@ Below is a closer look for each of them and proposed improvements.
     * There is no customisation
 
 
-### To do list me (Competitor app)
+## To do list me (Competitor app)
 
 * **Pros**:
     * Has many functionalities
