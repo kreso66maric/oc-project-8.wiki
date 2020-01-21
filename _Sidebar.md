@@ -25,3 +25,4 @@
 ### [Performance Audit](https://github.com/kreso66maric/oc-project-8/wiki/Performance-Audit)
 * [To do list audit](https://github.com/kreso66maric/oc-project-8/wiki/Performance-Audit#to-do-list-app)
 * [To do list me audit](https://github.com/kreso66maric/oc-project-8/wiki/Performance-Audit#to-do-list-me)
+* [Apps Comparison](https://github.com/kreso66maric/oc-project-8/wiki/Performance-Audit#app-comparison)
