@@ -25,7 +25,7 @@ and proposed improvements.
 
 ## Metrics
 
-![Audit metrics for to do list app](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/performance-metrics-02.png)
+![Audit metrics for to do list app](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/metrics-01.png)
 
 # Improvements to consider
 
