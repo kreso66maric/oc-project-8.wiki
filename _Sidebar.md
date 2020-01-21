@@ -21,6 +21,7 @@
 * [Other Components](https://github.com/kreso66maric/oc-project-8/wiki/Technical-Documentation#other-components)
 * [Dependencies used](https://github.com/kreso66maric/oc-project-8/wiki/Technical-Documentation#dependencies-used-for-this-project)
 ### [Bug Fixes](https://github.com/kreso66maric/oc-project-8/wiki/Bug-Fixes)
+### [Testing with Jasmine](https://github.com/kreso66maric/oc-project-8/wiki/Testing)
 ### [Performance Audit](https://github.com/kreso66maric/oc-project-8/wiki/Performance-Audit)
 * [To do list audit](https://github.com/kreso66maric/oc-project-8/wiki/Performance-Audit#to-do-list-app)
 * [To do list me audit](https://github.com/kreso66maric/oc-project-8/wiki/Performance-Audit#to-do-list-me)
