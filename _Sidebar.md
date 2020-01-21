@@ -8,7 +8,7 @@
 ### [Home](https://github.com/kreso66maric/oc-project-8/wiki)
 ### [Introduction](https://github.com/kreso66maric/oc-project-8/wiki/Introduction)
 * [Instaling](https://github.com/kreso66maric/oc-project-8/wiki/Introduction#installing)
-* [Features]()
+* [Features](https://github.com/kreso66maric/oc-project-8/wiki/Introduction#features)
 ### [User Guide](https://github.com/kreso66maric/oc-project-8/wiki/User-Guide)
 * [Adding item on the list](https://github.com/kreso66maric/oc-project-8/wiki/User-Guide#1-adding-your-first-item-on-the-list)
 * [Mark to-do as completed or set to active](https://github.com/kreso66maric/oc-project-8/wiki/User-Guide#2-mark-to-do-as-completed-or-set-to-active-again)
