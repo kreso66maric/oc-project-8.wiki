@@ -12,7 +12,7 @@ Further testing will include network performance and possible optimizations.
 * To do list app (Our app)
 * [ToDoListMe](http://todolistme.net/) (Competitors app)
 
-# Audits
+# To do list app
 
 # Overview
 
@@ -64,7 +64,7 @@ and proposed improvements.
 
 ![Audit network performance](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/performance-network-01.png)
 
-# Audits
+# To do list me
 
 # Overview
 
