@@ -10,4 +10,4 @@ To find the tests for the project navigate to the project root folder. Inside yo
     * Graphical representation for tests to see if there are any errors. 
 ![SpecRunner.html example image](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/todos-tests-01.png)
 
-For more information about Jasmine framework [here](https://jasmine.github.io/setup/nodejs.html) is a link for official documentation.
+For more information about Jasmine framework [here](https://jasmine.github.io/pages/getting_started.html) is a link for official documentation.
