@@ -7,7 +7,7 @@
 
 ### [Home](https://github.com/kreso66maric/oc-project-8/wiki)
 ### [Introduction](https://github.com/kreso66maric/oc-project-8/wiki/Introduction)
-### [App Installation](https://github.com/kreso66maric/oc-project-8/wiki/App-Installation)
+* [Instaling](https://github.com/kreso66maric/oc-project-8/wiki/Introduction#installing)
 ### [User Guide](https://github.com/kreso66maric/oc-project-8/wiki/User-Guide)
 ### [App Features](https://github.com/kreso66maric/oc-project-8/wiki/App-Features)
 ### [Technical Documentation](https://github.com/kreso66maric/oc-project-8/wiki/Technical-Documentation)
