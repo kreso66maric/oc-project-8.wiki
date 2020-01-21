@@ -15,5 +15,18 @@ This will run `npm` and install dependencies needed to run the application.
 Project is now ready and you can open it by **double-clicking** `index.html` file located in the root project folder.
 To open graphical interface for Jasmine tests, from root folder navigate to folder called test and double-click `SpecRunner.html`.
 
+# Features
+
+
+1. Toggle all items to completed or reverse
+1.Button to toggle to-do as complete
+1. Number of active items in the list
+1. Filter items (**All**, **Active**, **Completed**)
+1. Enter your to-do item
+1. Button to remove to-do item from the list
+1. Remove all completed items
+
+
+
 
 
