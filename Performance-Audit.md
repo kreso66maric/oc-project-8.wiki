@@ -14,7 +14,7 @@ Further testing will include network performance and possible optimizations.
 
 # To do list app
 
-# Overview
+## Overview
 
 Audit performance for our app is looking good overall.
 Main improvements could be made
@@ -66,7 +66,7 @@ and proposed improvements.
 
 # To do list me
 
-# Overview
+## Overview
 
 Audit results for competitor app are somewhat poor. All categories are quite low, lowest being the accessibility.
 Below is a closer look for each of them and proposed improvements.
