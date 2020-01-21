@@ -1,6 +1,5 @@
 # Features
 
-![Features example](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/todos-example-legend.png)
 
 1. Toggle all items to completed or reverse
 1.Button to toggle to-do as complete
