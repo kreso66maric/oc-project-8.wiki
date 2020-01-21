@@ -31,4 +31,3 @@
 * Double click the item you wish to edit
 * Edit the item and press Enter or click outside the input field to save changes
 
-![Features example](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/todos-example-features.png)
