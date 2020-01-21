@@ -123,3 +123,50 @@ Below is a closer look for each of them and proposed improvements.
 # Network performance
 
 ![Audit network performance image](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/performance-network-02.png)
+
+# App Comparison
+
+||To do list|To do list me|
+|---|---|---|
+|**Rendering**| 187ms| 204ms|
+|**Speed index**| 1.9s| 4.7s|
+|**Time to interactive**| 1.9s| 7.9s|
+
+## Summary
+
+### To do list (Our app)
+
+* **Pros**:
+    * Simple design
+    * Easy to understand and get started with
+    * Low memory consumption
+    * Fast page load
+    * Based on MVC model
+
+* **Cons**:
+    * Limited functionality
+    * Not connected with a server for data storage
+    * There is no customisation
+
+
+### To do list me (Competitor app)
+
+* **Pros**:
+    * Has many functionalities
+    * Data can be stored both locally and remotely after registration
+    * Some customisation option
+
+* **Cons**:
+    * Slow loading time
+    * Google Ads delay loading the page
+    * Memory consumption
+
+
+# Possible app updates
+
+## Here are some future functionalities to consider:
+* Connection to the server for more permanent data storage
+* Sorting items by importance
+* Rearranging todo items in the list
+
+
