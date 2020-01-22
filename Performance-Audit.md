@@ -108,7 +108,7 @@ Below is a closer look for each of them and proposed improvements.
 **Improvements**:
 * Does not use HTTPS
 * Does not use HTTP/2 for ll of its resources
-* Includes front-end JavaScript libraries with known security volnerabilities
+* Includes front-end JavaScript libraries with known security vulnerabilities
 * Browser errors were logged to the console
 
 
