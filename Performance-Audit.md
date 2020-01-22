@@ -5,7 +5,7 @@
 
 Performance audit was made using developer tools **lighthouse** audit.
 This is an automated tool for improving the quality of web pages.
-Further testing will include network performance and possible optimizations.
+Further testing will include network performance and possible optimisations.
 
 ### Audits made for following apps
 
