@@ -169,4 +169,8 @@ Below is a closer look for each of them and proposed improvements.
 * Sorting items by importance
 * Rearranging todo items in the list
 
+## Performance recommendations
+
+* Consider to reduce image sizing and compression for faster download times and less data consumption.
+* JavaScript files can be minified to reduce size and parse time.
 
