@@ -39,11 +39,11 @@ It is designed around *Model*-*View*-*Controller* (**MVC**) framework.
 Open source testing framework for JavaScript. It aims to run on any JavaScript enabled platform. It is easy to read and write. It provides a set of built-in matchers, matchers simply return a Boolean value: true if the expectation is matched or false if the expectation doesn't match.
 
 Jasmine comes with an inbuilt test runner, so it can run browser tests by including a simple `SpecRunner.html` file.
-For more information check their official [documentation](https://jasmine.github.io/pages/getting_started.html).
 
 * Supports asynchronous testing
 * Makes use of "spies" for implementing test doubles
 * Supports testing of front-end code through a front-end extension of Jasmine called Jasmine-jQuery
+* For more information check their official [documentation](https://jasmine.github.io/pages/getting_started.html)
 
 ## FAQ
 
