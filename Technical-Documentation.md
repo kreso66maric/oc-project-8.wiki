@@ -6,6 +6,8 @@ Application was build using web technologies **HTML5**, **CSS3**, **JavaScript**
 It is designed around *Model*-*View*-*Controller* (**MVC**) framework.
 **MVC** is an architectural pattern that separates an application into three main logical components: *Model*, *View*, and *Controller*.
 
+![MVC diagram example mage](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/asp-net-mvc-architecture.png)
+
 ## Main Components
 
 * **Model**: Includes all the data and it's related logic
