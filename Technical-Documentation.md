@@ -19,7 +19,7 @@ It is designed around *Model*-*View*-*Controller* (**MVC**) framework.
 * `app.js` Main application module
 * `store.js` The database management of the app, it uses the browser local storage
 * `template.js` Used to build the interface to html
-* `helper.js` This is a library of methods use globaly by other modules
+* `helper.js` This is a library of methods use globally by other modules
 * `model.js` Updates the local database via the `store.js`
 * `view.js` Renders the view to the user and captures events and changes in the UI
 * `controller.js` Communicates between the view and model
@@ -29,4 +29,15 @@ It is designed around *Model*-*View*-*Controller* (**MVC**) framework.
 * `todomvc-app-css`
 * `todomvc-common`
 * `jasmine-core`
+
+
+## FAQ
+
+* Q: How do I start the app?
+    * A: In terminal navigate to app's root folder and run the command `npm install`. Now you can open `index.html` in any browser you like.
+
+* Q: How to run the tests?
+    * A: In the app's root folder open `test` folder and double click on `SpecRunner.html`. This will give you visual presentation of tests to see if they pass or not.
+
+
 
