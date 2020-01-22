@@ -1,4 +1,7 @@
-![App example image](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/todo-example-01.png)
+
+<p align="left">
+  <img width="400" height="470" src="https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/todo-example-01.png" alt="Todo application example image">
+</p>
 
 
 **To-do list** app is an application tool that helps you with time management and with tracking daily tasks. It is simple and intuitive to use and offers clean and readable design.
