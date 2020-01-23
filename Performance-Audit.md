@@ -62,7 +62,9 @@ and proposed improvements.
 
 # Network performance
 
-![Audit network performance](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/performance-network-01.png)
+<p align="left">
+  <img width="270" height="200" src="https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/performance-network-01.png">
+</p>
 
 # To do list me
 
@@ -122,7 +124,10 @@ Below is a closer look for each of them and proposed improvements.
 
 # Network performance
 
-![Audit network performance image](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/performance-network-02.png)
+<p align="left">
+  <img width="270" height="200" src="https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/performance-network-02.png">
+</p>
+
 
 # App Comparison
 
