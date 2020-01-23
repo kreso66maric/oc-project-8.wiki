@@ -25,7 +25,8 @@ Function that produced IDs for each item as they were created. Original code was
 
 **Fixed Code**
 
-In this fix UTC time is introduced adding `newId = new Date().getTime();`. 
+In this fix UTC time is introduced adding `newId = new Date().getTime();`.
+This method returns the numeric value corresponding to the time for the specified date according to the universal time. `getTime()` method is the number of milliseconds since 1 January 1970.
 
 ![Bug fix example fixed](https://github.com/kreso66maric/oc-project-8/blob/master/wiki_img/bug-fix-04.png)
 
